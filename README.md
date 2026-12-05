@@ -2,7 +2,11 @@
 <!-- ===================== HERO SECTION ===================== -->
 
 <p align="center">
-  <img src="https://github.com/coder-khayrul/coder-khayrul/blob/main/khayrul%20islam%20cover%20%20-%20Copy.png" width="100%" alt="Khayrul Islam Cover"/>
+  <img
+    src="github-banner.png"
+    width="100%"
+    alt="Khayrul Islam - Full Stack Developer"
+  />
 </p>
 
 <div align="center">
