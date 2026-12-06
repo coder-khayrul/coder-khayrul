@@ -28,8 +28,6 @@
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=coder-khayrul&label=PROFILE+VIEWS&color=0EA5E9&style=flat-square" alt="Profile Views"/>
-
 </div>
 
 ---
@@ -61,7 +59,7 @@ I believe great software combines thoughtful design, clean code, and meaningful 
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="100%" alt="Developer Coding"/>
+<img src="/stack-anim.gif" width="100%" alt="Developer Coding"/>
 
 <br/>
 
